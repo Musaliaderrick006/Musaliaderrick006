@@ -1,37 +1,110 @@
-﻿# Hi, I'm Derrick Musalia 👋
+﻿# Derrick Musalia 👋
 
-**Full-Stack & Android Developer**
+**Software Developer | Full-Stack & Android Development**
 
-I build practical software that solves real-world problems—especially at the intersection of **healthcare/pharmacy workflows** and **modern web & mobile engineering**.
+I am a software developer passionate about designing and building practical software solutions that address real-world problems.
 
----
+My work spans web application development, backend engineering, native Android development, business management systems, and digital payment solutions.
 
-### 🚀 Featured Projects
-
-- **[PharmaGuard AI](https://github.com/Musaliaderrick006/pharmaguard-ai)** — Pharmacy inventory & dispensing platform built with **Python & Django**. Features FEFO (First-Expired, First-Out) batch expiry tracking, multi-batch intake, prescription dispensing with patient records, and stock transfer workflows.
-- **[Vendie](https://github.com/Musaliaderrick006/vendie)** — Offline-first native Android app built with **Kotlin & Jetpack Compose** for multi-business management, activity tracking, authentication, and backup export auditing.
-- **[Dokip](https://github.com/Musaliaderrick006/dokip)** — Events booking, quote builder, and **M-Pesa** payment integration web platform built with **Python & Django**.
+I enjoy turning ideas into functional products, exploring new technologies, and continuously improving my engineering skills.
 
 ---
 
-### 🛠️ Tech Stack
+## 🚀 Featured Projects
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### PharmaGuard AI
+**Python · Django · SQLite**
 
-**Frameworks & Tools**
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+A pharmacy management and inventory intelligence platform designed to improve inventory control and streamline pharmacy operations.
+
+- Medicine catalogue and batch management.
+- FEFO-based inventory management.
+- Stock receiving and dispensing workflows.
+- Inventory monitoring and expiry alerts.
+- Role-based access and facility management.
+
+[Explore PharmaGuard AI](https://github.com/Musaliaderrick006/pharmaguard-ai)
+
+### Vendie
+**Kotlin · Jetpack Compose · Android**
+
+An offline-first native Android application built for multi-business management and activity tracking.
+
+- Native Android application development.
+- Offline-first architecture.
+- Business management and authentication.
+- Activity tracking.
+- Backup export auditing.
+
+[Explore Vendie](https://github.com/Musaliaderrick006/vendie)
+
+### Dokip
+**Python · Django · M-Pesa**
+
+An event booking and management platform designed to simplify event reservations, quotation generation and payment workflows.
+
+- Event booking management.
+- Quotation builder.
+- M-Pesa payment integration.
+- Backend and web application development.
+
+[Explore Dokip](https://github.com/Musaliaderrick006/dokip)
 
 ---
 
-### 📊 GitHub Stats
+## 🛠️ Technical Skills
 
-![Derrick's GitHub stats](https://github-readme-stats.vercel.app/api?username=Musaliaderrick006&show_icons=true&theme=tokyonight&hide_border=true)
+**Programming Languages**
+- Python
+- Kotlin
+- JavaScript
+- HTML5
+- CSS3
+
+**Frameworks & Development**
+- Django
+- Flask
+- Jetpack Compose
+- Native Android Development
+
+**Databases & Tools**
+- SQLite
+- Git and GitHub
+- Android Studio
+- PyCharm
+- Visual Studio Code
+
+**Productivity Tools**
+- Microsoft Excel
+- Microsoft Word
+- Microsoft Access
+- Google Sheets
+
+---
+
+## 💡 Areas of Interest
+
+- Full-Stack Software Development
+- Android Application Development
+- Information Systems
+- Artificial Intelligence
+- Database Design and Management
+- Business Process Automation
+- Digital Payment Systems
+
+---
+
+## 📊 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Musaliaderrick006&show_icons=true&hide_border=true&theme=default)
+
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** [@Musaliaderrick006](https://github.com/Musaliaderrick006)
+- **Email:** derrickmusalia193@gmail.com
+
+---
+
+*Building useful software. Solving real problems. Learning continuously.*
