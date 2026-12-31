@@ -8,7 +8,7 @@ I build practical software that solves real-world problems—especially at the i
 
 ### 🚀 Featured Projects
 
-- **[PharmaGuard AI](https://github.com/Musaliaderrick006)** — Pharmacy inventory & dispensing platform built with **Python & Flask**. Features FEFO (First-Expired, First-Out) batch expiry tracking, multi-batch intake, prescription dispensing with patient records, and AI-assisted stock transfer workflows.
+- **[PharmaGuard AI](https://github.com/Musaliaderrick006/pharmaguard-ai)** — Pharmacy inventory & dispensing platform built with **Python & Django**. Features FEFO (First-Expired, First-Out) batch expiry tracking, multi-batch intake, prescription dispensing with patient records, and stock transfer workflows.
 - **[Vendie](https://github.com/Musaliaderrick006/vendie)** — Offline-first native Android app built with **Kotlin & Jetpack Compose** for multi-business management, activity tracking, authentication, and backup export auditing.
 - **[Dokip](https://github.com/Musaliaderrick006/dokip)** — Events booking, quote builder, and **M-Pesa** payment integration web platform built with **Python & Django**.
 
